@@ -1,0 +1,5 @@
+{
+  "name": "Cabine d'essayage virtuelle Remix",
+  "description": "Une application professionnelle d'essayage virtuel utilisant l'IA de Google pour habiller automatiquement divers modèles humains avec les vêtements de travail Blåkläder. L'application crée des visualisations de produits réalistes et de haute qualité en plaçant des articles vestimentaires téléchargés sur des modèles humains générés par l'IA dans des environnements de travail industriels.",
+  "requestFramePermissions": []
+}
